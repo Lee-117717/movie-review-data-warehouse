@@ -1,0 +1,46 @@
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# ===== Java / Maven =====
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.apt_generated/
+.factorypath
+
+# ===== Node.js =====
+node_modules/
+dist/
+.env.local
+.env.*.local
+*.log
+npm-debug.log*
+
+# ===== OS =====
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+
+# ===== 大文件 / 安装包 =====
+*.tar.gz
+*.rar
+*.exe
+*.mp4
+*.zip
+*.dmg
+*.iso
+
+# ===== 临时文件 =====
+*.swp
+*.swo
+*~
+\#*\#
