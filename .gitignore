@@ -44,3 +44,7 @@ ehthumbs.db
 *.swo
 *~
 \#*\#
+
+# Binary documents
+*.docx
+*.doc

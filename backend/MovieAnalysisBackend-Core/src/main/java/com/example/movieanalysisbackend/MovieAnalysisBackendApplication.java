@@ -12,9 +12,6 @@ public class MovieAnalysisBackendApplication implements CommandLineRunner {
     @Value("${spring.datasource.username}")
     private String dbUsername;
 
-    @Value("${spring.datasource.password}")
-    private String dbPassword;
-
     @Value("${spring.datasource.url}")
     private String dbUrl;
 
@@ -24,10 +21,9 @@ public class MovieAnalysisBackendApplication implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        System.out.println("===== 实际加载的数据库配置 =====");
+        System.out.println("===== 数据库连接信息 =====");
         System.out.println("URL: " + dbUrl);
         System.out.println("用户名: " + dbUsername);
-        System.out.println("密码: " + dbPassword);
         System.out.println("===============================");
     }
 }
